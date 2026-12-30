@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "ccoords",
+  "version": "${version}",
+  "name": "Chat Coords (UNOFFICIAL)",
+  "description": "Sends your coordinates in the chat with the press of a button.",
+  "authors": [
+    "MrBoogyBam",
+    "ZimonIsHim"
+  ],
+  "contact": {
+    "sources": "https://github.com/JustHari01/Chat-Coords-1.21.1-Fabric-Port"
+  },
+  "license": "MIT",
+  "icon": "assets/ccoords/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "net.mrboogybam.chatcoords.ChatCoordsClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "java": ">=21",
+    "minecraft": "1.21.1",
+    "fabric-api": "*"
+  },
+  "contributors": [
+    "JustHari01"
+  ]
+}
